@@ -46,7 +46,7 @@ export const AuthPage: React.FC = () => {
         <div>
           <div className="flex items-center gap-3">
             <img
-              src="/logo-resarean.png"
+              src={`${import.meta.env.BASE_URL}logo-resarean.png`}
               alt="Logo RESAREAN LOGAM"
               className="w-12 h-12 rounded-xl object-cover border border-white/20 shadow-md shrink-0"
             />

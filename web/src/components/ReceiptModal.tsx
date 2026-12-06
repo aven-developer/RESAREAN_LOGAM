@@ -61,7 +61,7 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({ txWithItems, onClose
         <div className="p-6 text-slate-800 space-y-4">
           <div className="text-center border-b border-dashed border-slate-300 pb-4">
             <img
-              src="/logo-resarean.png"
+              src={`${import.meta.env.BASE_URL}logo-resarean.png`}
               alt="Logo RESAREAN LOGAM"
               className="w-12 h-12 rounded-xl object-cover mx-auto mb-2 shadow-sm"
             />

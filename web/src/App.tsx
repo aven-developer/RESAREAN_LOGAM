@@ -27,7 +27,7 @@ const MainApp: React.FC = () => {
     return (
       <div className="min-h-screen bg-surface-bg flex flex-col items-center justify-center gap-3">
         <img
-          src="/logo-resarean.png"
+          src={`${import.meta.env.BASE_URL}logo-resarean.png`}
           alt="Logo RESAREAN LOGAM"
           className="w-14 h-14 rounded-2xl object-cover shadow-md animate-pulse"
         />

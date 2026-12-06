@@ -100,7 +100,7 @@ service cloud.firestore {
         <div className="p-5 border-b border-white/10">
           <div className="flex items-center gap-3">
             <img
-              src="/logo-resarean.png"
+              src={`${import.meta.env.BASE_URL}logo-resarean.png`}
               alt="Logo RESAREAN LOGAM"
               className="w-10 h-10 rounded-xl object-cover border border-white/20 shrink-0 shadow-sm"
             />
@@ -184,7 +184,7 @@ service cloud.firestore {
       <header className="no-print lg:hidden sticky top-0 z-30 bg-brand text-white px-4 py-3 flex items-center justify-between shadow-sm">
         <div className="flex items-center gap-2.5 min-w-0">
           <img
-            src="/logo-resarean.png"
+            src={`${import.meta.env.BASE_URL}logo-resarean.png`}
             alt="Logo RESAREAN LOGAM"
             className="w-8 h-8 rounded-lg object-cover border border-white/20 shrink-0"
           />
