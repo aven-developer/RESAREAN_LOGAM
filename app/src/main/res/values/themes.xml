@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <style name="Theme.BesiTua" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+
+        <!-- Status colors -->
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOnError">@color/colorOnError</item>
+
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/app_background</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnBackground">@color/colorOnBackground</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <!-- Typography -->
+        <item name="textAppearanceHeadline1">@style/TextAppearance.ScrapMetalPro.Display</item>
+        <item name="textAppearanceHeadline4">@style/TextAppearance.ScrapMetalPro.Headline</item>
+        <item name="textAppearanceHeadline6">@style/TextAppearance.ScrapMetalPro.Title</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.ScrapMetalPro.Body</item>
+        <item name="textAppearanceCaption">@style/TextAppearance.ScrapMetalPro.Caption</item>
+    </style>
+    
+    <style name="Theme.ScrapMetalPro.DarkActionBar" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="android:colorBackground">@color/app_background</item>
+        <item name="colorSurface">@color/colorSurface</item>
+    </style>
+
+    <!-- Preset Themes for Dynamic Color Theme Picker -->
+    <style name="Theme.BesiTua.Red" parent="Theme.BesiTua">
+        <item name="colorPrimary">#D32F2F</item>
+        <item name="colorPrimaryVariant">#B71C1C</item>
+        <item name="android:statusBarColor">#D32F2F</item>
+    </style>
+    
+    <style name="Theme.BesiTua.Blue" parent="Theme.BesiTua">
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorPrimaryVariant">#0D47A1</item>
+        <item name="android:statusBarColor">#1976D2</item>
+    </style>
+    
+    <style name="Theme.BesiTua.Yellow" parent="Theme.BesiTua">
+        <item name="colorPrimary">#FBC02D</item>
+        <item name="colorPrimaryVariant">#F57F17</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="android:statusBarColor">#FBC02D</item>
+    </style>
+    
+    <style name="Theme.BesiTua.Purple" parent="Theme.BesiTua">
+        <item name="colorPrimary">#7B1FA2</item>
+        <item name="colorPrimaryVariant">#4A148C</item>
+        <item name="android:statusBarColor">#7B1FA2</item>
+    </style>
+    
+    <style name="Theme.BesiTua.DeepOrange" parent="Theme.BesiTua">
+        <item name="colorPrimary">#E64A19</item>
+        <item name="colorPrimaryVariant">#BF360C</item>
+        <item name="android:statusBarColor">#E64A19</item>
+    </style>
+    
+    <style name="Theme.BesiTua.Teal" parent="Theme.BesiTua">
+        <item name="colorPrimary">#00796B</item>
+        <item name="colorPrimaryVariant">#004D40</item>
+        <item name="android:statusBarColor">#00796B</item>
+    </style>
+    
+    <style name="Theme.BesiTua.BlueGrey" parent="Theme.BesiTua">
+        <item name="colorPrimary">#455A64</item>
+        <item name="colorPrimaryVariant">#263238</item>
+        <item name="android:statusBarColor">#455A64</item>
+    </style>
+    <style name="Theme.BesiTua.Pink" parent="Theme.BesiTua">
+        <item name="colorPrimary">#E91E63</item>
+        <item name="colorPrimaryVariant">#C70041</item>
+        <item name="android:statusBarColor">#E91E63</item>
+    </style>
+    <style name="Theme.BesiTua.Indigo" parent="Theme.BesiTua">
+        <item name="colorPrimary">#3F51B5</item>
+        <item name="colorPrimaryVariant">#1D2F93</item>
+        <item name="android:statusBarColor">#3F51B5</item>
+    </style>
+    <style name="Theme.BesiTua.LightBlue" parent="Theme.BesiTua">
+        <item name="colorPrimary">#03A9F4</item>
+        <item name="colorPrimaryVariant">#0087D2</item>
+        <item name="android:statusBarColor">#03A9F4</item>
+    </style>
+    <style name="Theme.BesiTua.Cyan" parent="Theme.BesiTua">
+        <item name="colorPrimary">#00BCD4</item>
+        <item name="colorPrimaryVariant">#009AB2</item>
+        <item name="android:statusBarColor">#00BCD4</item>
+    </style>
+    <style name="Theme.BesiTua.Green" parent="Theme.BesiTua">
+        <item name="colorPrimary">#4CAF50</item>
+        <item name="colorPrimaryVariant">#2A8D2E</item>
+        <item name="android:statusBarColor">#4CAF50</item>
+    </style>
+    <style name="Theme.BesiTua.LightGreen" parent="Theme.BesiTua">
+        <item name="colorPrimary">#8BC34A</item>
+        <item name="colorPrimaryVariant">#69A128</item>
+        <item name="android:statusBarColor">#8BC34A</item>
+    </style>
+    <style name="Theme.BesiTua.Lime" parent="Theme.BesiTua">
+        <item name="colorPrimary">#CDDC39</item>
+        <item name="colorPrimaryVariant">#ABBA17</item>
+        <item name="android:statusBarColor">#CDDC39</item>
+    </style>
+    <style name="Theme.BesiTua.Amber" parent="Theme.BesiTua">
+        <item name="colorPrimary">#FFC107</item>
+        <item name="colorPrimaryVariant">#DD9F00</item>
+        <item name="android:statusBarColor">#FFC107</item>
+    </style>
+    <style name="Theme.BesiTua.Orange" parent="Theme.BesiTua">
+        <item name="colorPrimary">#FF9800</item>
+        <item name="colorPrimaryVariant">#DD7600</item>
+        <item name="android:statusBarColor">#FF9800</item>
+    </style>
+    <style name="Theme.BesiTua.Brown" parent="Theme.BesiTua">
+        <item name="colorPrimary">#795548</item>
+        <item name="colorPrimaryVariant">#573326</item>
+        <item name="android:statusBarColor">#795548</item>
+    </style>
+    <style name="Theme.BesiTua.Grey" parent="Theme.BesiTua">
+        <item name="colorPrimary">#9E9E9E</item>
+        <item name="colorPrimaryVariant">#7C7C7C</item>
+        <item name="android:statusBarColor">#9E9E9E</item>
+    </style>
+    <style name="Theme.BesiTua.NeonGreen" parent="Theme.BesiTua">
+        <item name="colorPrimary">#39FF14</item>
+        <item name="colorPrimaryVariant">#17DD00</item>
+        <item name="android:statusBarColor">#39FF14</item>
+    </style>
+    <style name="Theme.BesiTua.NeonPink" parent="Theme.BesiTua">
+        <item name="colorPrimary">#FF00FF</item>
+        <item name="colorPrimaryVariant">#DD00DD</item>
+        <item name="android:statusBarColor">#FF00FF</item>
+    </style>
+    <style name="Theme.BesiTua.PastelPurple" parent="Theme.BesiTua">
+        <item name="colorPrimary">#B39DDB</item>
+        <item name="colorPrimaryVariant">#917BB9</item>
+        <item name="android:statusBarColor">#B39DDB</item>
+    </style>
+    <style name="Theme.BesiTua.PastelPink" parent="Theme.BesiTua">
+        <item name="colorPrimary">#F48FB1</item>
+        <item name="colorPrimaryVariant">#D26D8F</item>
+        <item name="android:statusBarColor">#F48FB1</item>
+    </style>
+    <style name="Theme.BesiTua.PastelBlue" parent="Theme.BesiTua">
+        <item name="colorPrimary">#90CAF9</item>
+        <item name="colorPrimaryVariant">#6EA8D7</item>
+        <item name="android:statusBarColor">#90CAF9</item>
+    </style>
+</resources>

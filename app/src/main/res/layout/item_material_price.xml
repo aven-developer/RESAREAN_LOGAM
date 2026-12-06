@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/cvMain"
+    android:layout_margin="6dp"
+    app:cardElevation="2dp"
+    app:cardCornerRadius="12dp"
+    app:cardBackgroundColor="@color/colorSurface">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp">
+
+        <!-- Nama Material -->
+        <TextView
+            android:id="@+id/tvMaterialName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="@color/text_primary"
+            android:maxLines="2"
+            android:ellipsize="end"
+            tools:text="Besi Cor Super A"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Price and Unit Container -->
+        <LinearLayout
+            android:id="@+id/llPriceContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvMaterialName">
+
+            <TextView
+                android:id="@+id/tvPricePerKg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="?attr/colorPrimary"
+                tools:text="Rp 6.500" />
+
+            <TextView
+                android:id="@+id/tvUnit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="3dp"
+                android:textSize="11sp"
+                android:textColor="@color/text_secondary"
+                tools:text="/ kg" />
+        </LinearLayout>
+
+        <!-- Bottom Info & Action Row -->
+        <!-- Update Info Badge (Left) -->
+        <LinearLayout
+            android:id="@+id/llUpdateInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_badge_light_grey"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btnDeletePrice"
+            app:layout_constraintTop_toTopOf="@id/btnDeletePrice"
+            app:layout_constraintBottom_toBottomOf="@id/btnDeletePrice"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintWidth_default="wrap">
+
+            <ImageView
+                android:id="@+id/ivTrendIcon"
+                android:layout_width="12dp"
+                android:layout_height="12dp"
+                android:src="@drawable/ic_trending_up"
+                app:tint="?attr/colorPrimary"
+                android:contentDescription="Trend Icon" />
+
+            <TextView
+                android:id="@+id/tvUpdateInfo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:textSize="10sp"
+                android:textColor="@color/text_secondary"
+                android:maxLines="1"
+                android:ellipsize="end"
+                tools:text="Baru saja" />
+        </LinearLayout>
+
+        <!-- Tombol Hapus (Middle-Right) -->
+        <ImageButton
+            android:id="@+id/btnDeletePrice"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:layout_marginEnd="4dp"
+            android:layout_marginTop="10dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_delete"
+            app:tint="?attr/colorError"
+            android:contentDescription="Hapus Material"
+            app:layout_constraintEnd_toStartOf="@id/btnEditPrice"
+            app:layout_constraintTop_toBottomOf="@id/llPriceContainer"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <!-- Tombol Edit (Right) -->
+        <ImageButton
+            android:id="@+id/btnEditPrice"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:layout_marginTop="10dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_edit"
+            app:tint="?attr/colorSecondary"
+            android:contentDescription="Edit Harga"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/llPriceContainer"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

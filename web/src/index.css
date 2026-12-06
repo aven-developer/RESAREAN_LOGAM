@@ -1,0 +1,265 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: 31 78 61;
+  --brand-dark: 20 56 43;
+  --brand-light: 46 107 79;
+  --brand-soft: 232 245 233;
+  --surface-bg: 244 250 246;
+}
+
+/* =========================================================
+   DYNAMIC BRAND THEME OVERRIDES (instant CSS var support)
+   ========================================================= */
+.bg-brand {
+  background-color: rgb(var(--brand)) !important;
+}
+.bg-brand-dark {
+  background-color: rgb(var(--brand-dark)) !important;
+}
+.bg-brand-light {
+  background-color: rgb(var(--brand-light)) !important;
+}
+.bg-brand-soft {
+  background-color: rgb(var(--brand-soft)) !important;
+}
+.bg-brand-soft\/60 {
+  background-color: rgb(var(--brand-soft) / 0.6) !important;
+}
+.hover\:bg-brand:hover {
+  background-color: rgb(var(--brand)) !important;
+}
+.hover\:bg-brand-light:hover {
+  background-color: rgb(var(--brand-light)) !important;
+}
+.hover\:bg-brand-soft:hover {
+  background-color: rgb(var(--brand-soft)) !important;
+}
+.text-brand {
+  color: rgb(var(--brand)) !important;
+}
+.hover\:text-brand:hover {
+  color: rgb(var(--brand)) !important;
+}
+.border-brand {
+  border-color: rgb(var(--brand)) !important;
+}
+.border-brand\/40 {
+  border-color: rgb(var(--brand) / 0.4) !important;
+}
+.hover\:border-brand\/50:hover {
+  border-color: rgb(var(--brand) / 0.5) !important;
+}
+.focus\:border-brand:focus {
+  border-color: rgb(var(--brand)) !important;
+}
+.from-brand-dark {
+  --tw-gradient-from: rgb(var(--brand-dark)) var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgb(var(--brand-dark) / 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+.via-brand {
+  --tw-gradient-to: rgb(var(--brand) / 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), rgb(var(--brand)) var(--tw-gradient-via-position), var(--tw-gradient-to) !important;
+}
+.to-brand-light {
+  --tw-gradient-to: rgb(var(--brand-light)) var(--tw-gradient-to-position) !important;
+}
+
+/* =========================================================
+   FULL DARK MODE SUPPORT (html.dark)
+   ========================================================= */
+html.dark {
+  color-scheme: dark;
+  --surface-bg: 11 17 32;
+}
+
+html.dark body,
+html.dark .bg-surface-bg {
+  background-color: #0b1120 !important;
+  color: #e2e8f0 !important;
+}
+
+html.dark .bg-white,
+html.dark .bg-white\/90 {
+  background-color: #162033 !important;
+  color: #f1f5f9 !important;
+}
+
+html.dark aside .bg-white {
+  background-color: #ffffff !important;
+  color: rgb(var(--brand)) !important;
+}
+
+html.dark .bg-slate-50,
+html.dark .bg-slate-100,
+html.dark .hover\:bg-slate-50:hover,
+html.dark .hover\:bg-slate-50\/80:hover,
+html.dark .hover\:bg-slate-100:hover,
+html.dark .hover\:bg-slate-200:hover {
+  background-color: #1e293b !important;
+}
+
+html.dark .bg-emerald-50,
+html.dark .bg-brand-soft,
+html.dark .bg-brand-soft\/60 {
+  background-color: rgba(16, 185, 129, 0.14) !important;
+  border-color: rgba(16, 185, 129, 0.3) !important;
+}
+
+html.dark .bg-amber-50,
+html.dark .bg-amber-50\/70 {
+  background-color: rgba(245, 158, 11, 0.14) !important;
+  border-color: rgba(245, 158, 11, 0.3) !important;
+}
+
+html.dark .bg-red-50,
+html.dark .hover\:bg-red-50:hover {
+  background-color: rgba(239, 68, 68, 0.15) !important;
+  border-color: rgba(239, 68, 68, 0.32) !important;
+}
+
+html.dark .bg-blue-50 {
+  background-color: rgba(59, 130, 246, 0.15) !important;
+}
+
+html.dark .bg-purple-50 {
+  background-color: rgba(168, 85, 247, 0.15) !important;
+}
+
+html.dark .text-slate-900,
+html.dark .text-slate-800 {
+  color: #f8fafc !important;
+}
+
+html.dark .text-slate-700 {
+  color: #e2e8f0 !important;
+}
+
+html.dark .text-slate-600,
+html.dark .text-slate-500,
+html.dark .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+html.dark .text-emerald-900,
+html.dark .text-emerald-800,
+html.dark .text-emerald-700 {
+  color: #6ee7b7 !important;
+}
+
+html.dark .text-amber-900,
+html.dark .text-amber-800,
+html.dark .text-amber-700,
+html.dark .text-amber-600 {
+  color: #fcd34d !important;
+}
+
+html.dark .text-red-900,
+html.dark .text-red-800,
+html.dark .text-red-700,
+html.dark .text-red-600 {
+  color: #fca5a5 !important;
+}
+
+html.dark .text-blue-600,
+html.dark .text-blue-700 {
+  color: #93c5fd !important;
+}
+
+html.dark .text-purple-600 {
+  color: #d8b4fe !important;
+}
+
+html.dark .text-brand {
+  color: #6ee7b7 !important;
+}
+
+html.dark aside .bg-white.text-brand {
+  color: rgb(var(--brand)) !important;
+}
+
+html.dark .border-slate-100,
+html.dark .border-slate-200,
+html.dark .border-slate-200\/80,
+html.dark .border-slate-300,
+html.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+html.dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #293548 !important;
+}
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
+  border-color: #334155 !important;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #64748b !important;
+}
+
+html.dark nav.fixed.bottom-0 {
+  background-color: #162033 !important;
+  border-color: #293548 !important;
+}
+
+@layer base {
+  html {
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+/* Print styling for Struk & Laporan */
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  html,
+  html.dark,
+  body,
+  html.dark body {
+    background: #ffffff !important;
+    color: #212121 !important;
+  }
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  main > div {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-receipt {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}

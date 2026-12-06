@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "708586871094",
+    "project_id": "scrapmetalpro",
+    "storage_bucket": "scrapmetalpro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708586871094:android:3f3925e06998970fd8bb97",
+        "android_client_info": {
+          "package_name": "com.company.pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtPOh7FObpFQDBpMh7OtF1QtFzIi1upyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708586871094:android:5106d14ddbfe9f8fd8bb97",
+        "android_client_info": {
+          "package_name": "com.scrapmetal.pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtPOh7FObpFQDBpMh7OtF1QtFzIi1upyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708586871094:android:d03caa2c591b7c90d8bb97",
+        "android_client_info": {
+          "package_name": "com.scrapmetal.pro.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtPOh7FObpFQDBpMh7OtF1QtFzIi1upyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

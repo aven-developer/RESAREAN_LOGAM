@@ -1,0 +1,38 @@
+# Gradle & Android build artifacts
+.gradle/
+.kotlin/
+build/
+app/build/
+*/build/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Local machine & IDE config
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Keystores & secrets
+*.jks
+*.keystore
+*.p12
+
+# Web (Vite / React / Firebase Hosting)
+web/node_modules/
+web/dist/
+web/.env
+web/.env.local
+web/.env.*.local
+web/.firebase/
+web/*.log
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log

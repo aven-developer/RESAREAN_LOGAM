@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="colorPrimary">#1F4E3D</color>
+    <color name="colorPrimaryVariant">#2E6B4F</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <!-- Secondary Brand Colors -->
+    <color name="colorSecondary">#F5A623</color>
+    <color name="colorSecondaryVariant">#D98C15</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+
+    <!-- Background & Surface -->
+    <color name="app_background">#F4FAF6</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnBackground">#212121</color>
+    <color name="colorOnSurface">#212121</color>
+
+    <!-- Status Colors -->
+    <color name="colorError">#E53935</color>
+    <color name="colorOnError">#FFFFFF</color>
+    
+    <color name="income_green">#2E7D32</color>
+    <color name="expense_red">#C62828</color>
+    <color name="neutral_grey">#757575</color>
+    <color name="light_grey">#E0E0E0</color>
+
+    <!-- Misc Colors -->
+    <color name="divider_color">#E0E0E0</color>
+    <color name="card_shadow">#1A000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Tambahan agar resource layout tidak error -->
+    <color name="colorPrimaryDark">#14382B</color>
+
+    <color name="windowBackground">#F4FAF6</color>
+    <color name="accent_orange">#F5A623</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+
+    <color name="success">#2E7D32</color>
+    <color name="warning">#F5A623</color>
+    <color name="danger">#C62828</color>
+
+    <color name="metal_gray">#607D8B</color>
+    <color name="iron_dark">#424242</color>
+    <color name="steel_blue">#455A64</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <!-- Profile Specific Colors -->
+    <color name="bg_profile">#F0F4F0</color>
+    <color name="text_main">#1A1A1A</color>
+    <color name="text_sub">#999999</color>
+    <color name="white_trans_15">#26FFFFFF</color>
+    <color name="white_trans_60">#99FFFFFF</color>
+    
+    <color name="pastel_green">#E8F5E9</color>
+    <color name="icon_green">#2E7D32</color>
+    
+    <color name="pastel_yellow">#FFF8E1</color>
+    <color name="icon_yellow">#F57F17</color>
+    
+    <color name="pastel_blue">#E3F2FD</color>
+    <color name="icon_blue">#1565C0</color>
+    
+    <color name="pastel_purple">#F3E5F5</color>
+    <color name="icon_purple">#6A1B9A</color>
+
+</resources>

@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <!-- ==========================================
+         BERANDA (DASHBOARD)
+         ========================================== -->
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.scrapmetal.pro.presentation.home.HomeFragment"
+        android:label="Beranda"
+        tools:layout="@layout/fragment_home">
+        
+
+        <action
+            android:id="@+id/action_home_to_transactionDetail"
+            app:destination="@id/transactionDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+
+        <action
+            android:id="@+id/action_home_to_addItem"
+            app:destination="@id/addItemFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/slide_out_down" />
+
+        <action
+            android:id="@+id/action_home_to_priceHistory"
+            app:destination="@id/priceHistoryFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <!-- ==========================================
+         AKTIVITAS
+         ========================================== -->
+    <fragment
+        android:id="@+id/transactionFragment"
+        android:name="com.scrapmetal.pro.presentation.transaction.TransactionFragment"
+        android:label="Aktivitas"
+        tools:layout="@layout/fragment_transaction">
+
+        <action
+            android:id="@+id/action_transaction_to_newTransaction"
+            app:destination="@id/newTransactionFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/slide_out_down" />
+
+        <action
+            android:id="@+id/action_transaction_to_detail"
+            app:destination="@id/transactionDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/newTransactionFragment"
+        android:name="com.scrapmetal.pro.presentation.transaction.NewTransactionFragment"
+        android:label="Transaksi Baru"
+        tools:layout="@layout/fragment_new_transaction">
+        <argument
+            android:name="transactionType"
+            app:argType="string"
+            android:defaultValue="PURCHASE" />
+        <argument
+            android:name="prefilledItems"
+            app:argType="string[]"
+            app:nullable="true"
+            android:defaultValue="@null" />
+
+        <action
+            android:id="@+id/action_newTransaction_to_preview"
+            app:destination="@id/previewReceiptFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+
+    <!-- Preview Struk -->
+    <fragment
+        android:id="@+id/previewReceiptFragment"
+        android:name="com.scrapmetal.pro.presentation.transaction.PreviewReceiptFragment"
+        android:label="Preview Struk"
+        tools:layout="@layout/fragment_preview_receipt">
+        <argument
+            android:name="receiptNumber"
+            app:argType="string" />
+        <argument
+            android:name="supplierName"
+            app:argType="string" />
+        <argument
+            android:name="totalWeight"
+            app:argType="float" />
+        <argument
+            android:name="totalPrice"
+            app:argType="long" />
+        <argument
+            android:name="itemLabels"
+            app:argType="string[]" />
+        <argument
+            android:name="paymentMethod"
+            app:argType="string"
+            android:defaultValue="TUNAI" />
+        <argument
+            android:name="transactionType"
+            app:argType="string"
+            android:defaultValue="PURCHASE" />
+    </fragment>
+
+    <!-- Detail Transaksi -->
+    <fragment
+        android:id="@+id/transactionDetailFragment"
+        android:name="com.scrapmetal.pro.presentation.transaction.TransactionDetailFragment"
+        android:label="Detail Transaksi"
+        tools:layout="@layout/fragment_transaction_detail">
+        <argument
+            android:name="transactionId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- ==========================================
+         HARGA (MATERIAL PRICE)
+         ========================================== -->
+    <fragment
+        android:id="@+id/priceFragment"
+        android:name="com.scrapmetal.pro.presentation.price.PriceFragment"
+        android:label="Harga"
+        tools:layout="@layout/fragment_price">
+
+        <action
+            android:id="@+id/action_price_to_addItem"
+            app:destination="@id/addItemFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/slide_out_down" />
+
+        <action
+            android:id="@+id/action_price_to_history"
+            app:destination="@id/priceHistoryFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addItemFragment"
+        android:name="com.scrapmetal.pro.presentation.price.AddItemFragment"
+        android:label="Tambah Material"
+        tools:layout="@layout/fragment_add_item">
+        <argument
+            android:name="materialId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/priceHistoryFragment"
+        android:name="com.scrapmetal.pro.presentation.price.PriceHistoryFragment"
+        android:label="Riwayat Harga"
+        tools:layout="@layout/fragment_price_history">
+        <argument
+            android:name="materialId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- ==========================================
+         LAPORAN (REPORT)
+         ========================================== -->
+    <fragment
+        android:id="@+id/reportFragment"
+        android:name="com.scrapmetal.pro.presentation.report.ReportFragment"
+        android:label="Laporan"
+        tools:layout="@layout/fragment_report">
+        <action
+            android:id="@+id/action_reportFragment_to_transactionDetailFragment"
+            app:destination="@id/transactionDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <!-- ==========================================
+         PEMASOK (SUPPLIER)
+         ========================================== -->
+    <fragment
+        android:id="@+id/supplierFragment"
+        android:name="com.scrapmetal.pro.presentation.supplier.SupplierFragment"
+        android:label="Pemasok"
+        tools:layout="@layout/fragment_supplier">
+
+        <action
+            android:id="@+id/action_supplier_to_detail"
+            app:destination="@id/supplierDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/supplierDetailFragment"
+        android:name="com.scrapmetal.pro.presentation.supplier.SupplierDetailFragment"
+        android:label="Detail Pemasok"
+        tools:layout="@layout/fragment_supplier_detail">
+        <argument
+            android:name="supplierId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_supplierDetail_to_transactionDetail"
+            app:destination="@id/transactionDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <!-- ==========================================
+         PENGATURAN (SETTINGS)
+         ========================================== -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.scrapmetal.pro.presentation.profile.ProfileFragment"
+        android:label="Profil"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_settings_to_auth"
+            app:destination="@id/authNav"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_settings_to_supplier"
+            app:destination="@id/supplierFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_settings_to_inventory"
+            app:destination="@id/inventoryFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_settings_to_accountSettings"
+            app:destination="@id/accountSettingsFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_settings_to_securitySettings"
+            app:destination="@id/securitySettingsFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <!-- ==========================================
+         PENGATURAN AKUN (ACCOUNT SETTINGS)
+         ========================================== -->
+    <fragment
+        android:id="@+id/accountSettingsFragment"
+        android:name="com.scrapmetal.pro.presentation.settings.AccountSettingsFragment"
+        android:label="Pengaturan Akun"
+        tools:layout="@layout/fragment_account_settings" />
+
+    <!-- ==========================================
+         PENGATURAN KEAMANAN (SECURITY SETTINGS)
+         ========================================== -->
+    <fragment
+        android:id="@+id/securitySettingsFragment"
+        android:name="com.scrapmetal.pro.presentation.settings.SecuritySettingsFragment"
+        android:label="Pengaturan Keamanan"
+        tools:layout="@layout/fragment_security_settings" />
+
+    <!-- ==========================================
+         INVENTORI BARANG (INVENTORY)
+         ========================================== -->
+    <fragment
+        android:id="@+id/inventoryFragment"
+        android:name="com.scrapmetal.pro.presentation.inventory.InventoryFragment"
+        android:label="Inventori Barang"
+        tools:layout="@layout/fragment_inventory" />
+
+    <!-- Auth flow (deep link after logout) -->
+    <activity
+        android:id="@+id/authNav"
+        android:name="com.scrapmetal.pro.presentation.auth.AuthActivity"
+        android:label="Auth" />
+
+</navigation>

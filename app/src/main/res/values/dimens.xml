@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+
+    <!-- Corners -->
+    <dimen name="corner_radius_card">12dp</dimen>
+    <dimen name="corner_radius_button">8dp</dimen>
+    
+    <!-- Elevations -->
+    <dimen name="elevation_card">4dp</dimen>
+    <dimen name="elevation_bottom_sheet">16dp</dimen>
+</resources>

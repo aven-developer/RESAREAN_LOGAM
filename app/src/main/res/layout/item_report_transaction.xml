@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="4dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/colorSurface">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Avatar bulat inisial penjual -->
+        <TextView
+            android:id="@+id/tvSellerInitial"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            tools:text="A"
+            tools:background="?attr/colorPrimary"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <!-- Nama Penjual -->
+        <TextView
+            android:id="@+id/tvSellerName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            tools:text="Ahmad Budiman"
+            app:layout_constraintStart_toEndOf="@id/tvSellerInitial"
+            app:layout_constraintEnd_toStartOf="@id/tvTotalPrice"
+            app:layout_constraintTop_toTopOf="@id/tvSellerInitial" />
+
+        <!-- Waktu Transaksi -->
+        <TextView
+            android:id="@+id/tvTransactionTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="11sp"
+            tools:text="14:30"
+            app:layout_constraintStart_toEndOf="@id/tvSellerInitial"
+            app:layout_constraintTop_toBottomOf="@id/tvSellerName" />
+
+        <!-- Badge Jual/Beli -->
+        <TextView
+            android:id="@+id/tvTransactionType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="1dp"
+            android:background="@drawable/bg_badge_rounded"
+            tools:text="BELI"
+            app:layout_constraintStart_toEndOf="@id/tvTransactionTime"
+            app:layout_constraintTop_toTopOf="@id/tvTransactionTime"
+            app:layout_constraintBottom_toBottomOf="@id/tvTransactionTime" />
+
+        <!-- Chip Material -->
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipMaterial"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:textSize="11sp"
+            android:textColor="?attr/colorPrimary"
+            app:chipBackgroundColor="#E8F5E9"
+            app:chipStrokeColor="#A5D6A7"
+            app:chipStrokeWidth="1dp"
+            app:chipMinHeight="24dp"
+            app:chipStartPadding="8dp"
+            app:chipEndPadding="8dp"
+            tools:text="Kuningan (12 kg)"
+            app:layout_constraintStart_toEndOf="@id/tvSellerInitial"
+            app:layout_constraintEnd_toStartOf="@id/tvTotalPrice"
+            app:layout_constraintTop_toBottomOf="@id/tvTransactionTime" />
+
+        <!-- Total Harga Kanan -->
+        <TextView
+            android:id="@+id/tvTotalPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="?attr/colorPrimary"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            tools:text="Rp780.000"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

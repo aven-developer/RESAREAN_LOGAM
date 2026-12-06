@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RESAREAN LOGAM</string>
+
+    <!-- Auth -->
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_name">Nama Lengkap</string>
+    <string name="hint_phone">Nomor HP</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_register">Daftar</string>
+    <string name="btn_logout">Keluar</string>
+    <string name="label_forgot_password">Lupa password?</string>
+    <string name="label_no_account">Belum punya akun? Daftar</string>
+    <string name="label_have_account">Sudah punya akun? Masuk</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_inventory">Inventori</string>
+    <string name="nav_transaction">Transaksi</string>
+    <string name="nav_report">Laporan</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Dashboard -->
+    <string name="label_total_inventory_value">Nilai Inventori</string>
+    <string name="label_today_revenue">Pemasukan Hari Ini</string>
+    <string name="label_today_purchase">Pembelian Hari Ini</string>
+    <string name="label_today_profit">Keuntungan Hari Ini</string>
+    <string name="label_low_stock_alert">%d item stok rendah</string>
+
+    <!-- Inventory -->
+    <string name="label_add_item">Tambah Item</string>
+    <string name="label_edit_item">Edit Item</string>
+    <string name="label_delete_item">Hapus Item</string>
+    <string name="label_item_name">Nama Item</string>
+    <string name="label_category">Kategori</string>
+    <string name="label_stock">Stok (kg)</string>
+    <string name="label_price_per_kg">Harga per kg</string>
+    <string name="label_total_value">Total Nilai</string>
+    <string name="hint_search_items">Cari item besi tua…</string>
+    <string name="msg_delete_confirm">Hapus item ini? Tindakan tidak dapat dibatalkan.</string>
+    <string name="msg_empty_inventory">Belum ada item. Ketuk + untuk menambahkan.</string>
+
+    <!-- Transaction -->
+    <string name="label_purchase">Pembelian</string>
+    <string name="label_sale">Penjualan</string>
+    <string name="label_total_weight">Total Berat</string>
+    <string name="label_total_amount">Total Nilai</string>
+    <string name="label_payment_method">Metode Pembayaran</string>
+    <string name="label_notes">Catatan</string>
+    <string name="btn_add_to_cart">Tambah ke Keranjang</string>
+    <string name="btn_submit_transaction">Simpan Transaksi</string>
+    <string name="msg_empty_cart">Keranjang kosong. Pilih item terlebih dahulu.</string>
+    <string name="msg_transaction_success">Transaksi berhasil disimpan!</string>
+
+    <!-- Report -->
+    <string name="label_daily_report">Laporan Harian</string>
+    <string name="label_monthly_report">Laporan Bulanan</string>
+    <string name="label_profit">Keuntungan</string>
+    <string name="label_revenue">Pemasukan</string>
+    <string name="label_expense">Pengeluaran</string>
+
+    <!-- Common -->
+    <string name="btn_save">Simpan</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_retry">Coba Lagi</string>
+    <string name="msg_loading">Memuat data…</string>
+    <string name="msg_error_generic">Terjadi kesalahan. Silakan coba lagi.</string>
+    <string name="msg_no_internet">Tidak ada koneksi internet</string>
+
+    <!-- FileProvider -->
+    <string name="google_maps_key">YOUR_GOOGLE_MAPS_API_KEY</string>
+    <!-- Profile Redesign Strings -->
+    <string name="title_my_profile">Profil Saya</string>
+    <string name="role_owner">Pemilik Usaha</string>
+    <string name="label_total_all">Total Semua</string>
+    <string name="label_transactions">Transaksi</string>
+    <string name="label_suppliers">Pemasok</string>
+    
+    <string name="section_usaha">USAHA</string>
+    <string name="section_pengaturan">PENGATURAN</string>
+    <string name="section_aplikasi">APLIKASI</string>
+
+    <string name="menu_profile_usaha">Profil Usaha</string>
+    <string name="menu_manage_suppliers">Kelola Pemasok</string>
+    <string name="menu_inventory">Inventori Barang</string>
+    
+    <string name="menu_notifications">Notifikasi</string>
+    <string name="menu_security">Keamanan</string>
+    <string name="menu_printer">Printer Bluetooth</string>
+    <string name="menu_backup">Backup Data</string>
+    
+    <string name="menu_version">Versi Aplikasi</string>
+    <string name="menu_help">Bantuan &amp; FAQ</string>
+    
+    <string name="sub_active_suppliers">%d pemasok aktif</string>
+    <string name="sub_material_types">%d jenis material</string>
+    <string name="sub_notif_active">Reminder harga aktif</string>
+    <string name="sub_notif_inactive">Reminder nonaktif</string>
+    <string name="sub_security">PIN &amp; fingerprint</string>
+    <string name="sub_printer_connected">Terhubung: %s</string>
+    <string name="sub_printer_disconnected">Belum terhubung</string>
+    <string name="sub_backup_last">Terakhir: %s</string>
+    <string name="sub_backup_never">Belum pernah backup</string>
+    <string name="sub_help">Panduan penggunaan</string>
+    
+    <string name="badge_offline">Offline</string>
+    <string name="badge_online">Online</string>
+    <string name="badge_active">Aktif</string>
+    <string name="badge_newest">Terbaru</string>
+    <string name="badge_update">Ada Update</string>
+    
+    <string name="btn_logout_account">Keluar dari Akun</string>
+    <string name="msg_confirm_logout">Yakin ingin keluar?</string>
+    
+    <!-- Edit Profile Bottom Sheet -->
+    <string name="title_edit_profile">Edit Profil</string>
+    <string name="hint_business_name">Nama Usaha</string>
+    <string name="hint_owner_name">Nama Juragan</string>
+    <string name="hint_whatsapp">Nomor WhatsApp</string>
+    <string name="error_empty_field">Tidak boleh kosong</string>
+</resources>
